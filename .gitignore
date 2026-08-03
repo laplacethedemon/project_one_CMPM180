@@ -1,0 +1,5 @@
+addiction
+readable
+.verify-*
+*.o
+__pycache__/
